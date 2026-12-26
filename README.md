@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there! This is for my website :) Feel free to check it out! Butt, its still a work in progress!
 
 <!--
 **Kawaiiclive/kawaiiclive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
